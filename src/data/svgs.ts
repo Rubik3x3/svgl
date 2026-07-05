@@ -2,6 +2,12 @@ import type { iSVG } from "@/types/svg";
 
 export const svgs: iSVG[] = [
   {
+    title: "Onshape",
+    category: ["Software", "Design"],
+    route: "/library/onshape.svg",
+    url: "https://www.onshape.com/",
+  },
+  {
     title: "Ivy Framework",
     category: "Framework",
     route: "/library/ivy-framework.svg",
